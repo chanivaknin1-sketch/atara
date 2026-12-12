@@ -1,0 +1,133 @@
+// ATARA – מסד נתונים
+// ערכים קבועים (תפקיד, סטטוס וכו') נשמרים כמחרוזות; הרשימות המותרות מופיעות ב-src/constants.js
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id             Int       @id @default(autoincrement())
+  username       String    @unique
+  passwordHash   String
+  name           String
+  phone          String?
+  role           String // MANAGER | SECRETARY | WIGMAKER
+  active         Boolean   @default(true)
+  onVacation     Boolean   @default(false)
+  vacationSince  DateTime?
+  createdAt      DateTime  @default(now())
+
+  tickets        WigTicket[]   @relation("TicketWigmaker")
+  appointments   Appointment[] @relation("AppointmentWigmaker")
+  paymentsTaken  Payment[]     @relation("PaymentCreatedBy")
+}
+
+model Customer {
+  id           Int      @id @default(autoincrement())
+  name         String
+  phone        String
+  address      String?
+  headSize     String?
+  preferences  String?
+  recallDays   Int? // תדירות טיפול קבועה בימים (null = לא לקוחה קבועה)
+  createdAt    DateTime @default(now())
+
+  tickets      WigTicket[]
+  appointments Appointment[]
+  sales        Sale[]
+  payments     Payment[]
+}
+
+model WigTicket {
+  id          Int       @id @default(autoincrement())
+  number      Int       @unique // מספר פאה ממוחשב
+  customerId  Int
+  customer    Customer  @relation(fields: [customerId], references: [id])
+  service     String // WASH | REPAIR | ADJUST | CUSTOM_ORDER
+  description String?
+  status      String    @default("RECEIVED") // RECEIVED | IN_PROGRESS | READY | DELIVERED | DAMAGED
+  wigmakerId  Int?
+  wigmaker    User?     @relation("TicketWigmaker", fields: [wigmakerId], references: [id])
+  price       Float     @default(0)
+  receivedAt  DateTime  @default(now())
+  dueAt       DateTime
+  readyAt     DateTime?
+  deliveredAt DateTime?
+  notes       String?
+
+  payments    Payment[]
+}
+
+model Appointment {
+  id          Int      @id @default(autoincrement())
+  customerId  Int
+  customer    Customer @relation(fields: [customerId], references: [id])
+  wigmakerId  Int?
+  wigmaker    User?    @relation("AppointmentWigmaker", fields: [wigmakerId], references: [id])
+  service     String
+  startsAt    DateTime
+  durationMin Int      @default(30)
+  status      String   @default("SCHEDULED") // SCHEDULED | ARRIVED | DONE | CANCELLED
+  notes       String?
+}
+
+model Supplier {
+  id      Int     @id @default(autoincrement())
+  name    String
+  contact String?
+  phone   String?
+  items   InventoryItem[]
+}
+
+model InventoryItem {
+  id         Int       @id @default(autoincrement())
+  kind       String // WIG | PRODUCT
+  name       String // דגם / שם מוצר
+  color      String?
+  length     String?
+  hairType   String?
+  size       String?
+  price      Float
+  quantity   Int       @default(0)
+  supplierId Int?
+  supplier   Supplier? @relation(fields: [supplierId], references: [id])
+  sales      Sale[]
+}
+
+model Sale {
+  id          Int           @id @default(autoincrement())
+  customerId  Int
+  customer    Customer      @relation(fields: [customerId], references: [id])
+  itemId      Int
+  item        InventoryItem @relation(fields: [itemId], references: [id])
+  quantity    Int           @default(1)
+  price       Float // מחיר כולל
+  status      String        @default("OPEN") // OPEN | COMPLETED
+  createdAt   DateTime      @default(now())
+  completedAt DateTime?
+  payments    Payment[]
+}
+
+model Payment {
+  id                Int        @id @default(autoincrement())
+  customerId        Int
+  customer          Customer   @relation(fields: [customerId], references: [id])
+  amount            Float
+  method            String // CASH | CREDIT | TRANSFER | BIT | CHECK
+  kind              String     @default("FULL") // FULL | DEPOSIT | INSTALLMENT | BALANCE
+  installmentNo     Int?
+  installmentsTotal Int?
+  ticketId          Int?
+  ticket            WigTicket? @relation(fields: [ticketId], references: [id])
+  saleId            Int?
+  sale              Sale?      @relation(fields: [saleId], references: [id])
+  createdById       Int?
+  createdBy         User?      @relation("PaymentCreatedBy", fields: [createdById], references: [id])
+  createdAt         DateTime   @default(now())
+  notes             String?
+}

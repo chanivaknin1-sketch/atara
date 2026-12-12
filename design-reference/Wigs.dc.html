@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>פאות בטיפול</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#EFEAF6}
+.rl a{color:#FFFFFF;opacity:.75}.rl a:hover{opacity:1}
+a{color:#5B3A6B}a:hover{color:#452B52}
+.t{width:100%;border-collapse:separate;border-spacing:0;overflow:clip;font-size:14px}
+.t th{text-align:right;font-weight:600;color:#6A6273;font-size:12px;padding:10px 12px;border-bottom:1px solid #E7E0EC;background:#FAF8FC}
+.t td{padding:11px 12px;border-bottom:1px solid #F1ECF4;color:#241B2E;vertical-align:middle}
+.t tbody tr:last-child td{border-bottom:none}
+.chip{display:inline-block;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:600;white-space:nowrap}
+.inp{height:46px;width:100%;box-sizing:border-box;border:1px solid #EAE4EF;border-radius:14px;padding:0 14px;font:inherit;font-size:14px;background:#FFFFFF;color:#241B2E}
+.lbl{display:block;font-size:13px;color:#6A6273;margin-bottom:6px}
+</style>
+</helmet>
+<div dir="rtl" style="font-family: Rubik, system-ui, sans-serif; color: #241B2E; min-height: 100vh; background: #EFEAF6; padding: 20px; box-sizing: border-box">
+<div style="background: #FBFAFD; border-radius: 34px; box-shadow: 0 20px 50px rgba(60,40,90,0.10); display: flex; flex-wrap: wrap; min-height: calc(100vh - 40px); overflow: hidden">
+<nav class="rl" aria-label="תפריט ראשי" style="flex: 0 0 84px; margin: 18px; border-radius: 26px; background: #7A5A98; padding: 18px 0; display: flex; flex-direction: column; align-items: center; gap: 10px">
+<div role="img" aria-label="atara" style="width: 48px; height: 48px; border-radius: 16px; background: #FFFFFF; display: flex; align-items: center; justify-content: center; margin-bottom: 14px"><svg viewBox="0 -18 120 118" width="30" height="30" aria-hidden="true"><polygon points="0,100 5,100 37,9 60,100 73,100 41,0 33,0" fill="#4A2E5C"></polygon><polygon points="47,100 52,100 84,9 107,100 120,100 88,0 80,0" fill="#C2507A"></polygon><circle cx="37" cy="-10" r="4.5" fill="#4A2E5C"></circle><circle cx="84" cy="-10" r="4.5" fill="#C2507A"></circle></svg></div>
+<a href="Main.dc.html" aria-label="לוח בקרה" style="width: 66px; padding: 8px 0; border-radius: 16px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 11px; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 3l9 8"></path><path d="M5 10v10h14V10"></path></svg><span>בקרה</span></a>
+<a href="Appointments.dc.html" aria-label="תורים" style="width: 66px; padding: 8px 0; border-radius: 16px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 11px; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M16 3v4M8 3v4M3 10h18"></path></svg><span>תורים</span></a>
+<a href="Wigs.dc.html" aria-current="page" aria-label="פאות בטיפול" style="width: 66px; padding: 8px 0; border-radius: 16px; background: #FFFFFF; color: #7A5A98; opacity: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 11px; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="6" r="3"></circle><circle cx="6" cy="18" r="3"></circle><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"></path></svg><span>פאות</span></a>
+<a href="Customers.dc.html" aria-label="לקוחות" style="width: 66px; padding: 8px 0; border-radius: 16px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 11px; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="4"></circle><path d="M2 21v-1a6 6 0 0 1 12 0v1"></path><path d="M16 4a4 4 0 0 1 0 8M22 21v-1a6 6 0 0 0-4-5.6"></path></svg><span>לקוחות</span></a>
+<a href="Inventory.dc.html" aria-label="מלאי" style="width: 66px; padding: 8px 0; border-radius: 16px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 11px; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8 12 3 3 8v8l9 5 9-5z"></path><path d="M3 8l9 5 9-5M12 13v8"></path></svg><span>מלאי</span></a>
+<a href="Payments.dc.html" aria-label="תשלומים" style="width: 66px; padding: 8px 0; border-radius: 16px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 11px; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"></rect><path d="M2 10h20M6 15h4"></path></svg><span>תשלומים</span></a>
+<a href="Reports.dc.html" aria-label="דוחות" style="width: 66px; padding: 8px 0; border-radius: 16px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 11px; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"></path><path d="M8 17v-5M13 17V8M18 17v-9"></path></svg><span>דוחות</span></a>
+<a href="Team.dc.html" aria-label="צוות" style="width: 66px; padding: 8px 0; border-radius: 16px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 11px; text-decoration: none"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"></path></svg><span>צוות</span></a>
+<a href="WigMaker.dc.html" aria-label="יציאה" style="width: 66px; padding: 8px 0; border-radius: 16px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 11px; text-decoration: none; margin-top: auto"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h4a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2h-4M10 17l-5-5 5-5M5 12h11"></path></svg><span>יציאה</span></a>
+</nav>
+<main style="flex: 999 1 560px; min-width: 0; padding: 28px 12px 40px 32px; box-sizing: border-box; display: flex; flex-direction: column; gap: 22px; max-width: 1280px">
+<header style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<div><h1 style="margin: 0; font-size: 28px; font-weight: 600">פאות בטיפול</h1><p style="margin: 4px 0 0; color: #6A6273; font-size: 14px">23 פאות פתוחות · 2 מתעכבות · 1 נפגעה</p></div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center"><button type="button" style="display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 18px; border-radius: 999px; font-weight: 500; font-size: 14px; text-decoration: none; cursor: pointer; font-family: inherit; background: #7A5A98; color: #FFFFFF; border: none; box-shadow: 0 8px 18px rgba(122,90,152,0.28)">קליטת פאה</button></div>
+</header>
+<div style="display: flex; flex-wrap: wrap; gap: 8px"><button type="button" style="min-height: 36px; padding: 0 14px; border-radius: 999px; font-family: inherit; font-size: 13px; cursor: pointer; background: #7A5A98; color: #FFFFFF; border: none; box-shadow: 0 8px 18px rgba(122,90,152,0.28)">כל הפאניות</button><button type="button" style="min-height: 36px; padding: 0 14px; border-radius: 999px; font-family: inherit; font-size: 13px; cursor: pointer; background: #FFFFFF; color: #4A4352; border: none; box-shadow: 0 1px 6px rgba(36,27,46,0.06)">רחל</button><button type="button" style="min-height: 36px; padding: 0 14px; border-radius: 999px; font-family: inherit; font-size: 13px; cursor: pointer; background: #FFFFFF; color: #4A4352; border: none; box-shadow: 0 1px 6px rgba(36,27,46,0.06)">מרים</button><button type="button" style="min-height: 36px; padding: 0 14px; border-radius: 999px; font-family: inherit; font-size: 13px; cursor: pointer; background: #FFFFFF; color: #4A4352; border: none; box-shadow: 0 1px 6px rgba(36,27,46,0.06)">חנה</button><button type="button" style="min-height: 36px; padding: 0 14px; border-radius: 999px; font-family: inherit; font-size: 13px; cursor: pointer; background: #FFFFFF; color: #4A4352; border: none; box-shadow: 0 1px 6px rgba(36,27,46,0.06)">לאה</button><button type="button" style="min-height: 36px; padding: 0 14px; border-radius: 999px; font-family: inherit; font-size: 13px; cursor: pointer; background: #FFFFFF; color: #4A4352; border: none; box-shadow: 0 1px 6px rgba(36,27,46,0.06)">שרה</button><button type="button" style="min-height: 36px; padding: 0 14px; border-radius: 999px; font-family: inherit; font-size: 13px; cursor: pointer; background: #FFFFFF; color: #4A4352; border: none; box-shadow: 0 1px 6px rgba(36,27,46,0.06)">אסתר</button><button type="button" style="min-height: 36px; padding: 0 14px; border-radius: 999px; font-family: inherit; font-size: 13px; cursor: pointer; background: #FFFFFF; color: #4A4352; border: none; box-shadow: 0 1px 6px rgba(36,27,46,0.06)">רבקה</button><button type="button" style="min-height: 36px; padding: 0 14px; border-radius: 999px; font-family: inherit; font-size: 13px; cursor: pointer; background: #FFFFFF; color: #4A4352; border: none; box-shadow: 0 1px 6px rgba(36,27,46,0.06)">דבורה</button></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; align-items: start">
+<section aria-label="התקבלה" style="background: #EEE8F6; border-radius: 26px; padding: 14px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 2px 4px"><h2 style="margin: 0; font-size: 15px; font-weight: 700">התקבלה</h2><span style="font-size: 13px; font-weight: 600; color: #4A4352">4</span></div>
+<article style="background: #FFFFFF; border-radius: 18px; padding: 14px; box-shadow: 0 2px 10px rgba(36,27,46,0.06); display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; justify-content: space-between; align-items: baseline"><span style="font-weight: 700; font-size: 15px">#1058</span><span style="font-size: 12px; color: #6A6273">התקבלה היום</span></div>
+<div style="font-size: 14px">נעמי אורן</div>
+<div style="font-size: 13px; color: #6A6273">חפיפה וסירוק · טרם שויכה</div><div style="margin-top: 8px"><span class="chip" style="background: #EEE8F6; color: #5B3A6B">לשיוך</span></div>
+</article><article style="background: #FFFFFF; border-radius: 18px; padding: 14px; box-shadow: 0 2px 10px rgba(36,27,46,0.06); display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; justify-content: space-between; align-items: baseline"><span style="font-weight: 700; font-size: 15px">#1057</span><span style="font-size: 12px; color: #6A6273">יעד 19.12</span></div>
+<div style="font-size: 14px">אהובה שפירא</div>
+<div style="font-size: 13px; color: #6A6273">תיקון · רבקה</div>
+</article><article style="background: #FFFFFF; border-radius: 18px; padding: 14px; box-shadow: 0 2px 10px rgba(36,27,46,0.06); display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; justify-content: space-between; align-items: baseline"><span style="font-weight: 700; font-size: 15px">#1056</span><span style="font-size: 12px; color: #6A6273">יעד 20.12</span></div>
+<div style="font-size: 14px">צביה לנדאו</div>
+<div style="font-size: 13px; color: #6A6273">צביעה · אסתר</div>
+</article>
+<a href="#" style="font-size: 13px; padding: 4px; text-align: center">הצגת כל 4</a>
+</section><section aria-label="בטיפול" style="background: #E6DCEF; border-radius: 26px; padding: 14px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 2px 4px"><h2 style="margin: 0; font-size: 15px; font-weight: 700">בטיפול</h2><span style="font-size: 13px; font-weight: 600; color: #4A4352">10</span></div>
+<article style="background: #FFFFFF; border-radius: 18px; padding: 14px; box-shadow: 0 2px 10px rgba(36,27,46,0.06); display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; justify-content: space-between; align-items: baseline"><span style="font-weight: 700; font-size: 15px">#1031</span><span style="font-size: 12px; color: #6A6273">יעד 10.12</span></div>
+<div style="font-size: 14px">אילנה רוזן</div>
+<div style="font-size: 13px; color: #6A6273">תיקון · רחל</div><div style="margin-top: 8px"><span class="chip" style="background: #FCEFD9; color: #8A5300">מתעכבת · 9 ימים</span></div>
+</article><article style="background: #FFFFFF; border-radius: 18px; padding: 14px; box-shadow: 0 2px 10px rgba(36,27,46,0.06); display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; justify-content: space-between; align-items: baseline"><span style="font-weight: 700; font-size: 15px">#1036</span><span style="font-size: 12px; color: #6A6273">יעד 11.12</span></div>
+<div style="font-size: 14px">גיטי ברגר</div>
+<div style="font-size: 13px; color: #6A6273">צביעה · מרים</div><div style="margin-top: 8px"><span class="chip" style="background: #FCEFD9; color: #8A5300">מתעכבת · 8 ימים</span></div>
+</article><article style="background: #FFFFFF; border-radius: 18px; padding: 14px; box-shadow: 0 2px 10px rgba(36,27,46,0.06); display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; justify-content: space-between; align-items: baseline"><span style="font-weight: 700; font-size: 15px">#1042</span><span style="font-size: 12px; color: #6A6273">יעד 15.12</span></div>
+<div style="font-size: 14px">שושנה וייס</div>
+<div style="font-size: 13px; color: #6A6273">תיקון · חנה</div><div style="margin-top: 8px"><span class="chip" style="background: #FBE3E1; color: #A1281F">נפגעה – הועבר למנהלת</span></div>
+</article><article style="background: #FFFFFF; border-radius: 18px; padding: 14px; box-shadow: 0 2px 10px rgba(36,27,46,0.06); display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; justify-content: space-between; align-items: baseline"><span style="font-weight: 700; font-size: 15px">#1051</span><span style="font-size: 12px; color: #6A6273">יעד 16.12</span></div>
+<div style="font-size: 14px">בלומה אדלר</div>
+<div style="font-size: 13px; color: #6A6273">התאמה · שרה</div>
+</article><article style="background: #FFFFFF; border-radius: 18px; padding: 14px; box-shadow: 0 2px 10px rgba(36,27,46,0.06); display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; justify-content: space-between; align-items: baseline"><span style="font-weight: 700; font-size: 15px">#1053</span><span style="font-size: 12px; color: #6A6273">יעד 14.12</span></div>
+<div style="font-size: 14px">רינה הורוביץ</div>
+<div style="font-size: 13px; color: #6A6273">חפיפה וסירוק · רחל</div><div style="margin-top: 8px"><span class="chip" style="background: #F1ECF4; color: #4A4352">הועברה מדבורה</span></div>
+</article>
+<a href="#" style="font-size: 13px; padding: 4px; text-align: center">הצגת כל 10</a>
+</section><section aria-label="מוכנה לאיסוף" style="background: #FBE9F0; border: 1.5px solid #F2C6D6; border-radius: 26px; padding: 14px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 2px 4px"><h2 style="margin: 0; font-size: 15px; font-weight: 700; color: #9E2F57; display: flex; align-items: center; gap: 8px"><span aria-hidden="true" style="width: 10px; height: 10px; border-radius: 50%; background: #C2507A"></span>מוכנה לאיסוף</h2><span style="min-width: 26px; height: 26px; padding: 0 8px; box-sizing: border-box; border-radius: 999px; background: #C2507A; color: #FFFFFF; font-size: 13px; font-weight: 700; display: inline-flex; align-items: center; justify-content: center">6</span></div>
+<article style="background: #FFFFFF; border-radius: 18px; padding: 14px; box-shadow: 0 2px 10px rgba(194,80,122,0.10); display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; justify-content: space-between; align-items: baseline"><span style="font-weight: 700; font-size: 15px">#1047</span><span style="font-size: 12px; color: #6A6273">מוכנה מ־12.12</span></div>
+<div style="font-size: 14px">פנינה גולד</div>
+<div style="font-size: 13px; color: #6A6273">חפיפה וסירוק · לאה</div><div style="margin-top: 8px"><span class="chip" style="background: #E3F2EA; color: #2B6A4C">הודעה נשלחה</span></div>
+</article><article style="background: #FFFFFF; border-radius: 18px; padding: 14px; box-shadow: 0 2px 10px rgba(194,80,122,0.10); display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; justify-content: space-between; align-items: baseline"><span style="font-weight: 700; font-size: 15px">#1049</span><span style="font-size: 12px; color: #6A6273">מוכנה מ־12.12</span></div>
+<div style="font-size: 14px">מלכה קליין</div>
+<div style="font-size: 13px; color: #6A6273">קיצור ודילול · אסתר</div><div style="margin-top: 8px"><span class="chip" style="background: #EEE8F6; color: #5B3A6B">להודיע ללקוחה</span></div>
+</article><article style="background: #FFFFFF; border-radius: 18px; padding: 14px; box-shadow: 0 2px 10px rgba(194,80,122,0.10); display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; justify-content: space-between; align-items: baseline"><span style="font-weight: 700; font-size: 15px">#1044</span><span style="font-size: 12px; color: #6A6273">מוכנה מ־11.12</span></div>
+<div style="font-size: 14px">ברכה שטרן</div>
+<div style="font-size: 13px; color: #6A6273">חפיפה וסירוק · שרה</div><div style="margin-top: 8px"><span class="chip" style="background: #E3F2EA; color: #2B6A4C">הודעה נשלחה</span></div>
+</article>
+<a href="#" style="font-size: 13px; padding: 4px; text-align: center; color: #9E2F57">הצגת כל 6</a>
+</section><section aria-label="נמסרה השבוע" style="background: #ECEAEF; border-radius: 26px; padding: 14px; display: flex; flex-direction: column; gap: 10px; min-width: 0">
+<div style="display: flex; justify-content: space-between; align-items: center; padding: 2px 4px"><h2 style="margin: 0; font-size: 15px; font-weight: 700">נמסרה השבוע</h2><span style="font-size: 13px; font-weight: 600; color: #4A4352">7</span></div>
+<article style="background: #FFFFFF; border-radius: 18px; padding: 14px; box-shadow: 0 2px 10px rgba(36,27,46,0.06); display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; justify-content: space-between; align-items: baseline"><span style="font-weight: 700; font-size: 15px">#1039</span><span style="font-size: 12px; color: #6A6273">נמסרה 12.12</span></div>
+<div style="font-size: 14px">חיה לוי</div>
+<div style="font-size: 13px; color: #6A6273">תיקון · רחל</div>
+</article><article style="background: #FFFFFF; border-radius: 18px; padding: 14px; box-shadow: 0 2px 10px rgba(36,27,46,0.06); display: flex; flex-direction: column; gap: 4px">
+<div style="display: flex; justify-content: space-between; align-items: baseline"><span style="font-weight: 700; font-size: 15px">#1040</span><span style="font-size: 12px; color: #6A6273">נמסרה 11.12</span></div>
+<div style="font-size: 14px">יהודית כהן</div>
+<div style="font-size: 13px; color: #6A6273">חפיפה וסירוק · מרים</div>
+</article>
+<a href="#" style="font-size: 13px; padding: 4px; text-align: center">הצגת כל 7</a>
+</section>
+</div>
+<p style="margin: -8px 0 0; font-size: 12px; color: #6A6273">פאה נחשבת מתעכבת אחרי שבוע. פאנית שלא חזרה תוך 3 ימים – הפאות שלה עוברות לפאנית שנמצאת בסלון.</p>
+<section aria-label="קליטת פאה" style="background: #FFFFFF; border-radius: 26px; box-shadow: 0 6px 20px rgba(60,40,90,0.07); padding: 20px">
+<h2 style="margin: 0 0 4px; font-size: 16px; font-weight: 700">קליטת פאה לטיפול</h2>
+<p style="margin: 0 0 14px; font-size: 13px; color: #6A6273">מספר פאה יופק אוטומטית במקום פתק. פאה שלא שויכה תופיע בעמודת "התקבלה".</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; align-items: end">
+<div><label class="lbl" for="w-client">לקוחה</label><input id="w-client" class="inp" type="text" placeholder="שם או טלפון"></div>
+<div><label class="lbl" for="w-service">שירות</label><select id="w-service" class="inp"><option>חפיפה וסירוק</option><option>תיקון</option><option>קיצור / דילול</option><option>צביעה</option></select></div>
+<div><label class="lbl" for="w-maker">שיוך לפאנית</label><select id="w-maker" class="inp"><option>רבקה (2 פאות)</option><option>אסתר (2 פאות)</option><option>לאה (3 פאות)</option><option>שרה (3 פאות)</option><option>מרים (4 פאות)</option><option>חנה (4 פאות)</option><option>רחל (5 פאות)</option></select></div>
+<div><label class="lbl" for="w-due">תאריך מוכנות משוער</label><input id="w-due" class="inp" type="text" value="15.12.2026"></div>
+<div><label class="lbl" for="w-price">מחיר</label><input id="w-price" class="inp" type="text" value="₪180"></div>
+<button type="button" style="display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 18px; border-radius: 999px; font-weight: 500; font-size: 14px; text-decoration: none; cursor: pointer; font-family: inherit; background: #7A5A98; color: #FFFFFF; border: none; box-shadow: 0 8px 18px rgba(122,90,152,0.28)">קליטה והדפסת מדבקה</button>
+</div>
+</section>
+</main>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#5B3A6B","options":["#5B3A6B","#1F5F5B","#2A4D7A","#7A4A1F"]},"$preview":{"width":1440,"height":1340}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = {  }; }
+  renderVals() {
+    return { accent: this.props.accent ?? '#5B3A6B' };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>מסך פתיחה – ATARA</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500&family=Jost:wght@300&family=Rubik:wght@400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#3B2449}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes drop{0%{opacity:0;transform:translateY(-26px)}70%{opacity:1;transform:translateY(3px)}100%{opacity:1;transform:none}}
+@keyframes fill{from{width:0}to{width:100%}}
+@keyframes show{from{opacity:0}to{opacity:1}}
+.lg{animation:fadeUp 1s ease-out both}
+.crown{animation:drop .9s .9s ease-out both}
+.tg{animation:fadeUp 1s .5s ease-out both}
+.bar{animation:fill 2.4s 1.2s ease-in-out both}
+.go{animation:show .6s 3.4s ease-out both}
+@media (prefers-reduced-motion: reduce){.lg,.crown,.tg,.bar,.go{animation:none}}
+</style>
+</helmet>
+<div dir="rtl" style="min-height: 100vh; box-sizing: border-box; padding: 40px 24px; background: #3B2449; font-family: Rubik, system-ui, sans-serif; color: #F2E8DC; display: flex; flex-direction: column; align-items: center; justify-content: center; position: relative; overflow: hidden">
+<div aria-hidden="true" style="position: absolute; width: 760px; height: 760px; border-radius: 50%; border: 1px solid rgba(242,232,220,0.08); top: 50%; left: 50%; margin: -380px 0 0 -380px"></div>
+<div aria-hidden="true" style="position: absolute; width: 1100px; height: 1100px; border-radius: 50%; border: 1px solid rgba(242,232,220,0.05); top: 50%; left: 50%; margin: -550px 0 0 -550px"></div>
+<div style="position: relative; display: flex; flex-direction: column; align-items: center">
+<div class="lg"><div dir="ltr" role="img" aria-label="ATARA" style="display: flex; align-items: baseline; gap: 0.1em; font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 500; font-size: 130px; line-height: 1"><svg viewBox="0 0 72 100" aria-hidden="true" style="display: inline-block; height: 0.64em; width: 0.56em; overflow: visible"><polygon points="0,100 5,100 37,9 60,100 73,100 41,0 33,0" fill="#F2E8DC"></polygon></svg><span style="color: #F2E8DC">T</span><span style="position: relative; display: inline-flex"><svg viewBox="0 0 72 100" aria-hidden="true" style="display: inline-block; height: 0.64em; width: 0.56em; overflow: visible"><polygon points="0,100 5,100 37,9 60,100 73,100 41,0 33,0" fill="#F2E8DC"></polygon></svg><svg viewBox="0 0 40 22" aria-hidden="true" class="crown" style="position: absolute; width: 0.34em; height: 0.19em; top: -0.3em; left: 50%; margin-left: -0.17em"><path d="M2 20 L6 4 L14 13 L20 2 L26 13 L34 4 L38 20 Z" fill="#E8A0BC"></path></svg></span><span style="color: #F2E8DC">R</span><svg viewBox="0 0 72 100" aria-hidden="true" style="display: inline-block; height: 0.64em; width: 0.56em; overflow: visible"><polygon points="0,100 5,100 37,9 60,100 73,100 41,0 33,0" fill="#F2E8DC"></polygon></svg></div></div>
+<div class="tg" dir="ltr" style="font-family: Jost, system-ui, sans-serif; font-weight: 300; text-transform: uppercase; letter-spacing: 0.5em; font-size: 16px; margin-top: 22px">Wig Studio</div>
+<div style="width: 180px; height: 2px; border-radius: 2px; background: rgba(242,232,220,0.18); margin-top: 56px; overflow: hidden"><div class="bar" style="height: 100%; background: #E8A0BC; border-radius: 2px"></div></div>
+<a class="go" href="Main.dc.html" style="margin-top: 40px; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 32px; border-radius: 999px; border: 1px solid rgba(242,232,220,0.5); color: #F2E8DC; text-decoration: none; font-size: 15px; letter-spacing: 0.04em">כניסה למערכת</a>
+</div>
+<p style="position: absolute; bottom: 28px; margin: 0; font-size: 12px; color: #F2E8DC; opacity: 0.6">מערכת ניהול לסלון</p>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

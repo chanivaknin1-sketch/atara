@@ -1,0 +1,19 @@
+{
+  "name": "atara",
+  "private": true,
+  "description": "ATARA – מערכת ניהול לסלון פאות",
+  "scripts": {
+    "setup": "npm install && npm install --prefix server && npm install --prefix client && npm run db:setup --prefix server",
+    "dev": "concurrently -n server,client -c magenta,cyan \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "build": "npm run build --prefix client",
+    "start": "npm start --prefix server",
+    "render-build": "npm install --prefix server --include=dev && cd server && npx prisma generate && cd .. && npm install --prefix client --include=dev && npm run build --prefix client",
+    "render-start": "cd server && npx prisma db push --skip-generate && node prisma/seed.js && node src/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>מסך פאנית – טאבלט</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#EFEAF6}
+a{color:#5B3A6B}a:hover{color:#452B52}
+</style>
+</helmet>
+<div dir="rtl" style="width: 1180px; height: 820px; box-sizing: border-box; padding: 28px; font-family: Rubik, system-ui, sans-serif; color: #241B2E; background: #EFEAF6; display: flex; flex-direction: column; gap: 20px; overflow: hidden">
+<header style="display: flex; justify-content: space-between; align-items: center">
+<div><h1 style="margin: 0; font-size: 34px; font-weight: 600; letter-spacing: -0.5px">שלום רחל</h1><p style="margin: 4px 0 0; font-size: 15px; color: #6A6273">יום ראשון, 13 בדצמבר · {{openCount}} פאות פתוחות</p></div>
+<a href="Main.dc.html" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 18px; border-radius: 999px; background: #FFFFFF; box-shadow: 0 2px 10px rgba(36,27,46,0.06); color: #241B2E; text-decoration: none; font-weight: 500">יציאה</a>
+</header>
+<div style="display: flex; gap: 20px; flex: 1; min-height: 0">
+<section aria-label="התורים שלי היום" style="width: 330px; flex-shrink: 0; background: #FFFFFF; border-radius: 28px; box-shadow: 0 2px 12px rgba(36,27,46,0.05); padding: 20px; box-sizing: border-box; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 18px; font-weight: 700">התורים שלי היום</h2>
+<div style="display: flex; gap: 12px; padding: 12px; border-radius: 16px; background: #E3F2EA"><span style="font-weight: 700; font-size: 16px; width: 52px">09:30</span><div><div style="font-size: 15px; font-weight: 600">חיה לוי</div><div style="font-size: 13px; color: #4A4352">חפיפה וסירוק · הגיעה</div></div></div>
+<div style="display: flex; gap: 12px; padding: 12px; border-radius: 16px; background: #F7F4FA"><span style="font-weight: 700; font-size: 16px; width: 52px">13:00</span><div><div style="font-size: 15px; font-weight: 600">רינה הורוביץ</div><div style="font-size: 13px; color: #6A6273">איסוף פאה #1053</div></div></div>
+<div style="display: flex; gap: 12px; padding: 12px; border-radius: 16px; background: #F7F4FA"><span style="font-weight: 700; font-size: 16px; width: 52px">15:30</span><div><div style="font-size: 15px; font-weight: 600">נעמי אורן</div><div style="font-size: 13px; color: #6A6273">התאמה · 60 דק׳</div></div></div>
+<p style="margin: auto 0 0; font-size: 13px; color: #6A6273">מחירים ותשלומים מטופלים אצל המזכירות.</p>
+</section>
+<section aria-label="הפאות שלי" style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 12px">
+<h2 style="margin: 0; font-size: 18px; font-weight: 700">הפאות שלי</h2>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px">
+<sc-for list="{{wigs}}" as="w" hint-placeholder-count="5">
+<article style="background: #FFFFFF; border-radius: 28px; box-shadow: 0 2px 12px rgba(36,27,46,0.05); padding: 16px; display: flex; flex-direction: column; gap: 10px">
+<div style="display: flex; justify-content: space-between; align-items: baseline"><span style="font-size: 18px; font-weight: 700">#{{w.num}}</span><span style="font-size: 13px; color: {{w.dueColor}}; font-weight: 600">{{w.due}}</span></div>
+<div style="font-size: 15px">{{w.client}} · <a href="#">{{w.phone}}</a></div>
+<div style="font-size: 13px; color: #6A6273">{{w.service}}</div>
+<div role="group" aria-label="סטטוס" style="display: flex; gap: 6px">
+<button type="button" aria-pressed="{{w.s0}}" onClick="{{w.set0}}" style="flex: 1; min-height: 46px; border-radius: 999px; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer; border: 1px solid {{w.b0}}; background: {{w.bg0}}; color: {{w.c0}}">התקבלה</button>
+<button type="button" aria-pressed="{{w.s1}}" onClick="{{w.set1}}" style="flex: 1; min-height: 46px; border-radius: 999px; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer; border: 1px solid {{w.b1}}; background: {{w.bg1}}; color: {{w.c1}}">בטיפול</button>
+<button type="button" aria-pressed="{{w.s2}}" onClick="{{w.set2}}" style="flex: 1; min-height: 46px; border-radius: 999px; font-family: inherit; font-size: 14px; font-weight: 600; cursor: pointer; border: 1px solid {{w.b2}}; background: {{w.bg2}}; color: {{w.c2}}">מוכנה</button>
+</div>
+</article>
+</sc-for>
+</div>
+<p style="margin: 0; font-size: 13px; color: #6A6273">לחיצה על "מוכנה" מעדכנת את המזכירות להודיע ללקוחה.</p>
+</section>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accent":{"editor":"color","default":"#7A5A98","options":["#5B3A6B","#1F5F5B","#2A4D7A","#7A4A1F"]},"$preview":{"width":1180,"height":820}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { st: { 1031: 1, 1053: 1, 1059: 0, 1060: 1, 1061: 2 } };
+  }
+  renderVals() {
+    const accent = this.props.accent ?? '#7A5A98';
+    const base = [
+      { num: 1031, client: 'אילנה רוזן', phone: '053-7712345', service: 'תיקון', due: 'מתעכבת · 9 ימים', late: true },
+      { num: 1053, client: 'רינה הורוביץ', phone: '052-2345678', service: 'חפיפה וסירוק · הועברה מדבורה', due: 'יעד 14.12' },
+      { num: 1059, client: 'אהובה שפירא', phone: '053-4567890', service: 'קיצור ודילול', due: 'יעד 18.12' },
+      { num: 1060, client: 'צביה לנדאו', phone: '054-3456789', service: 'חפיפה וסירוק', due: 'יעד 15.12' },
+      { num: 1061, client: 'מלכה קליין', phone: '050-1234567', service: 'תיקון', due: 'יעד 16.12' }
+    ];
+    const st = this.state.st;
+    const wigs = base.map((w) => {
+      const cur = st[w.num];
+      const o = { ...w, dueColor: w.late && cur < 2 ? '#8A5300' : '#6A6273' };
+      [0, 1, 2].forEach((i) => {
+        const on = cur === i;
+        o['s' + i] = on ? 'true' : 'false';
+        const onColor = i === 2 ? '#C2507A' : accent;
+        o['bg' + i] = on ? onColor : '#FFFFFF';
+        o['c' + i] = on ? '#FFFFFF' : '#4A4352';
+        o['b' + i] = on ? onColor : '#E7E0EC';
+        o['set' + i] = () => this.setState({ st: { ...this.state.st, [w.num]: i } });
+      });
+      return o;
+    });
+    const openCount = base.filter((w) => st[w.num] < 2).length;
+    return { accent, wigs, openCount };
+  }
+}
+</script>
+</body>
+</html>
